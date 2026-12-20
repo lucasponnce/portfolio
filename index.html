@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lucas - Portfolio</title>
-  <meta name="description" content="Estudiante de Ing. en Sistemas. Desarrollo full-stack.">
+  <title>Lucas Ponce - Desarrollador Backend</title>
+  <meta name="description" content="Estudiante de Ingeniería en Sistemas. Desarrollo backend.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="nav">
-        <a href="#inicio" class="nav__brand">Lucas</a>
+        <a href="#inicio" class="nav__brand">Lucas Ponce</a>
 
         <ul class="nav__links">
             <li><a href="#proyectos">Proyectos</a></li>
@@ -43,9 +43,12 @@
     <section id="inicio" class="hero">
       <div class="hero__inner">
         <div class="hero__text">
-          <h1>Estudiante de Ingeniería en Sistemas Desarrollador Full Stack</h1>
-          <p class="hero__sub">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, soluta.</p>
-          <a href="#proyectos" class="btn">Ver proyectos</a>
+          <h1>
+            <span class="hero__greeting">Hola, soy</span>
+            <span class="hero__name">Lucas Ponce</span>
+            <span class="hero__role">Desarrollador Backend</span>
+          </h1>
+          <p class="hero__sub">Estudiante avanzado de Ingeniería en Sistemas. Construyo APIs y sistemas con Python, FastAPI, NestJS y PostgreSQL.</p>
         </div>
 
         <!-- Reemplazar esto cuando esté cargada la foto <img src="img/foto.jpg" alt="Foto de Lucas" class="hero__photo" width="320" height="320"> -->
@@ -57,13 +60,16 @@
       <h2>Proyectos</h2>
 
       <article class="project">
-        <div class="project_text">
+        <div class="project__text">
           <h3>Sistema de gestión para distribuidora de bebidas</h3>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam pariatur quae accusamus suscipit repellat blanditiis nemo amet odio nostrum aut.</p>
           <ul class="tags">
             <li>NestJS</li><li>TypeScript</li><li>PostgreSQL</li><li>Angular</li><li>Docker</li> 
           </ul>
-          <a href="https://github.com/lucasponnce/seminario-distribuidora" target="_blank" rel="noopener" class="project__link">Ver repositorio</a>
+          <a href="https://github.com/lucasponnce/seminario-distribuidora" target="_blank" rel="noopener" class="project__link">
+            <i class="devicon-github-original" aria-hidden="true"></i>
+            Ver repositorio
+          </a>
         </div>
         <!-- Reemplazar por <img src="img/distribuidora.png" alt="Imagen del proyecto">-->
         <div class="project__media"></div>
@@ -77,6 +83,10 @@
             <li>Python</li><li>FastAPI</li><li>Supabase</li><li>Gemini API</li><li>WhatsApp Cloud API</li>
           </ul>
           <!-- Agregar el link pendiente al repo -->
+          <a href="#" target="_blank" rel="noopener" class="project__link">
+            <i class="devicon-github-original" aria-hidden="true"></i>
+            Ver repositorio
+          </a>
         </div>
         <div class="project__media"></div>
       </article>
@@ -88,13 +98,15 @@
           <ul class="tags">
             <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>scikit-learn</li>
           </ul>
-          <a href="https://github.com/lucasponnce/api-guardian" target="_blank" rel="noopener" class="project__link">Ver repositorio</a>
+          <a href="https://github.com/lucasponnce/api-guardian" target="_blank" rel="noopener" class="project__link">
+            <i class="devicon-github-original" aria-hidden="true"></i>
+            Ver repositorio
+          </a>
         </div>
         <div class="project__media"></div>
       </article>
     </section>
 
-    </section>
     <section id="sobre-mi" class="about">
       <h2>Sobre mí</h2>
       <p>Soy estudiante avanzado de Ingeniería en Sistemas en la UTN FRVM. Me interesa el desarrollo backend, el diseño de bases de datos y el análisis de datos. Me gusta entender bien el problema antes de escribir código y modelar los datos con cuidado, porque ahí se define gran parte de cómo va a funcionar el sistema. Trabajo de forma ordenada, en equipo y por etapas, probando lo que construyo, y prefiero proyectos que se parezcan a casos reales más que a ejercicios de cátedra.</p>
@@ -102,27 +114,31 @@
     <section id="habilidades" class="skills">
       <h2>Habilidades</h2>
 
-      <ul class="tags">
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>TypeScript</li>
-        <li>NestJS</li>
-        <li>PostgreSQL</li>
-        <li>FastAPI</li>
-        <li>Angular</li>
-        <li>Supabase</li>
-        <li>Docker</li>
-        <li>Git</li>
-        <li>GitHub</li>
-        <li>Postman</li>
+      <ul class="tags tags--skills">
+        <li><i class="devicon-python-plain" aria-hidden="true"></i>Python</li>
+        <li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li>
+        <li><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+        <li><i class="devicon-nestjs-original" aria-hidden="true"></i>NestJS</li>
+        <li><i class="devicon-postgresql-plain" aria-hidden="true"></i>PostgreSQL</li>
+        <li><i class="devicon-fastapi-plain" aria-hidden="true"></i>FastAPI</li>
+        <li><i class="devicon-angularjs-plain" aria-hidden="true"></i>Angular</li>
+        <li><i class="devicon-supabase-plain" aria-hidden="true"></i>Supabase</li>
+        <li><i class="devicon-docker-plain" aria-hidden="true"></i>Docker</li>
+        <li><i class="devicon-git-plain" aria-hidden="true"></i>Git</li>
+        <li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
+        <li><i class="devicon-postman-plain" aria-hidden="true"></i>Postman</li>
       </ul>
 
-      <p class="skills_soft">
-        Resolución de problemas - Comunicación efectiva - Trabajo en equipo - Pensamiento crítico - Aprendizaje continuo
-      </p>
+      <ul class="tags tags--soft">
+        <li>Resolución de problemas</li>
+        <li>Comunicación efectiva</li>
+        <li>Trabajo en equipo</li>
+        <li>Pensamiento crítico</li>
+        <li>Aprendizaje continuo</li>
+      </ul>
     </section>
     <section id="contacto" class="contact">
-      <h2>Contacto</h2>
+      <h2>Trabajemos juntos</h2>
       <p class="contact__intro">
         ¿Querés charlar sobre una oportunidad? Escribime a
         <a href="mailto:luucasponnce75@gmail.com" class="contact__mail">luucasponnce75@gmail.com</a>
@@ -132,7 +148,6 @@
       <form class="form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="4829821f-433c-4ff6-96c7-cce2b6be56e8">
         <input type="hidden" name="subject" value="Nuevo mensaje desde el portfolio">
-        <!-- Reemplazar TU-DOMINIO cuando la publique <input type="hidden" name="redirect" value="https://TU-DOMINIO/gracias.html"> -->
         <input type="checkbox" name="botcheck" class="form__honeypot" tabindex="-1" autocomplete="off">
 
         <label for="nombre">Nombre</label>
@@ -147,13 +162,22 @@
         <button type="submit" class="btn">Enviar mensaje</button>
       </form>
 
+      <p class="form__status" role="status" aria-live="polite"></p>
+
       <div class="contact__social">
-        <a href="https://github.com/lucasponnce" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/lucasponnce" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/lucasponnce" target="_blank" rel="noopener">
+          <i class="devicon-github-original" aria-hidden="true"></i>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/lucasponnce" target="_blank" rel="noopener">
+          <i class="devicon-linkedin-plain" aria-hidden="true"></i>
+          LinkedIn
+        </a>
       </div>
     </section>
   </main>
 
   <footer></footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
