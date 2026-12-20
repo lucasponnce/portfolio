@@ -54,11 +54,9 @@ body {
   background-color: var(--bg);
   background-image:
     radial-gradient(ellipse 80% 35% at 50% 0%, var(--accent-soft), transparent 70%),
-    linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px),
     linear-gradient(to bottom, var(--bg) 0%, var(--bg-mid) 55%, var(--bg-deep) 100%);
-  background-size: 100% 100%, 48px 48px, 48px 48px, 100% 100%;
-  background-repeat: no-repeat, repeat, repeat, no-repeat;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
   color: var(--text);
   font-family: 'Inter', sans-serif;
   font-weight: 400;
@@ -95,7 +93,7 @@ a {
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 1.25rem;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.01em;
   transition: color 0.2s ease;
 }
 
@@ -114,6 +112,7 @@ a {
 .nav__links a {
   position: relative;
   font-size: 0.92rem;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
   transition: color 0.2s ease;
   padding: 0.25rem 0;
@@ -181,43 +180,34 @@ h1 {
   font-weight: 700;
   font-size: clamp(2.25rem, 5vw, 3.75rem);
   line-height: 1.1;
-  letter-spacing: -0.03em;
+  letter-spacing: 0.01em;
   margin: 0 0 1.25rem;
 }
 
-.hero__greeting,
 .hero__name,
 .hero__role {
   display: block;
 }
 
-.hero__greeting {
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 400;
-  font-size: 0.34em;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 0.6rem;
-}
-
 .hero__name {
-  font-size: 1.08em;
+  font-size: 1.3em;
   text-transform: uppercase;
-  line-height: 1.02;
+  line-height: 1.04;
+  letter-spacing: 0.04em;
 }
 
 .hero__role {
   font-size: 0.48em;
   color: var(--text-muted);
-  margin-top: 0.5rem;
-  letter-spacing: -0.01em;
+  margin-top: 0.55rem;
+  letter-spacing: 0.08em;
 }
 
 .hero__sub {
   color: var(--text-muted);
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   line-height: 1.65;
+  letter-spacing: 0.01em;
   max-width: 56ch;
   margin: 0;
 }
@@ -258,8 +248,9 @@ h2 {
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: clamp(1.75rem, 3vw, 2.15rem);
-  letter-spacing: -0.025em;
+  letter-spacing: 0.01em;
   margin: 0 0 2.75rem;
+  text-align: center;
 }
 
 /* ---------- PROYECTOS ---------- */
@@ -293,11 +284,11 @@ h2 {
 }
 
 .project__text {
-  flex: 1.05;
+  flex: 1 1 100%;
 }
 
 .project__media {
-  flex: 0.95;
+  flex: 1.2;
   aspect-ratio: 16 / 10;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -318,7 +309,7 @@ h2 {
   font-weight: 700;
   font-size: 1.45rem;
   line-height: 1.25;
-  letter-spacing: -0.015em;
+  letter-spacing: 0.01em;
   margin: 0 0 0.85rem;
 }
 
@@ -327,6 +318,7 @@ h2 {
   margin: 0 0 1.25rem;
   font-size: 0.98rem;
   line-height: 1.65;
+  letter-spacing: 0.01em;
 }
 
 /* ---------- TAGS ---------- */
@@ -342,6 +334,7 @@ h2 {
 .tags li {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
+  letter-spacing: 0.02em;
   padding: 0.3rem 0.7rem;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
@@ -361,6 +354,7 @@ h2 {
   gap: 0.5rem;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.88rem;
+  letter-spacing: 0.02em;
   color: var(--accent);
   padding: 0.45rem 0.85rem;
   border-radius: 8px;
@@ -374,46 +368,75 @@ h2 {
   border-color: var(--accent);
 }
 
-.project__link i,
-.tags--skills i {
-  font-size: 1.05rem;
+.project__link i {
+  font-size: 1.25rem;
   line-height: 1;
-  color: currentColor;
+}
+
+.tags--skills i {
+  font-size: 3.25rem;
+  line-height: 1;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.tags--skills li:hover i {
+  color: var(--accent);
 }
 
 /* ---------- SOBRE MÍ ---------- */
 .about p {
-  max-width: 72ch;
-  font-size: 1.1rem;
+  max-width: 100ch;
+  font-size: 1.25rem;
   line-height: 1.8;
+  letter-spacing: 0.01em;
   color: var(--text-muted);
-  margin: 0;
-  padding-left: 1.25rem;
-  border-left: 3px solid var(--accent);
+  margin: 0 auto;
+  text-align: justify;
 }
 
 /* ---------- HABILIDADES ---------- */
 .tags--skills {
-  gap: 0.65rem;
-  margin-bottom: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 2rem 1.25rem;
+  margin-bottom: 3rem;
 }
 
 .tags--skills li {
-  display: inline-flex;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 0.85rem;
-  padding: 0.45rem 0.9rem;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tags--skills li:hover {
+  transform: translateY(-4px);
+  color: var(--text);
+  border-color: transparent;
 }
 
 .tags--soft {
   gap: 0.55rem;
   margin: 0;
+  justify-content: center;
 }
 
 .tags--soft li {
   font-family: 'Inter', sans-serif;
   font-size: 0.88rem;
+  letter-spacing: 0.01em;
   padding: 0.4rem 0.85rem;
   color: var(--text-muted);
   background: var(--surface);
@@ -432,9 +455,13 @@ h2 {
 
 .contact__intro {
   color: var(--text-muted);
-  max-width: 65ch;
+  max-width: 100ch;
   margin: 0 0 2.25rem;
-  font-size: 1.05rem;
+  font-size: 1.25rem;
+  letter-spacing: 0.01em;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
 }
 
 .contact__mail {
@@ -457,11 +484,14 @@ h2 {
   border: 1px solid var(--border);
   border-radius: 16px;
   box-shadow: var(--shadow);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .form label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8rem;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
   color: var(--text-muted);
   margin-top: 0.75rem;
 }
@@ -503,7 +533,7 @@ h2 {
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 0.98rem;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.03em;
   transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -557,11 +587,15 @@ h2 {
   display: flex;
   gap: 1rem;
   margin-top: 2.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
 }
 
 .contact__social a {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 0.88rem;
+  letter-spacing: 0.02em;
   color: var(--text-muted);
   padding: 0.5rem 1rem;
   background: var(--surface);

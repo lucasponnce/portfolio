@@ -44,7 +44,6 @@
       <div class="hero__inner">
         <div class="hero__text">
           <h1>
-            <span class="hero__greeting">Hola, soy</span>
             <span class="hero__name">Lucas Ponce</span>
             <span class="hero__role">Desarrollador Backend</span>
           </h1>
@@ -62,28 +61,30 @@
       <article class="project">
         <div class="project__text">
           <h3>Sistema de gestión para distribuidora de bebidas</h3>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam pariatur quae accusamus suscipit repellat blanditiis nemo amet odio nostrum aut.</p>
+          <p>Backend y panel de control para gestión de stock mayorista, trazabilidad por lotes con lógica FEFO, roles y alertas de reposición. Arquitectura y detalle en el README.</p>
           <ul class="tags">
-            <li>NestJS</li><li>TypeScript</li><li>PostgreSQL</li><li>Angular</li><li>Docker</li> 
+            <li>NestJS</li>
+            <li>TypeScript</li>
+            <li>PostgreSQL</li>
+            <li>Prisma</li>
+            <li>Angular</li>
+            <li>Docker</li>
           </ul>
           <a href="https://github.com/lucasponnce/seminario-distribuidora" target="_blank" rel="noopener" class="project__link">
             <i class="devicon-github-original" aria-hidden="true"></i>
             Ver repositorio
           </a>
         </div>
-        <!-- Reemplazar por <img src="img/distribuidora.png" alt="Imagen del proyecto">-->
-        <div class="project__media"></div>
       </article>
 
       <article class="project project--reverse">
         <div class="project__text">
-          <h3>Bot de turnos por WhatsApp con IA</h3>
-          <p>Agenda turnos conversando con el cliente: la IA interpreta el pedido, consulta la disponibilidad real y confirma solo cuando el cliente acepta.</p>
+          <h3>Bot de Turnos - LP Peluquería</h3>
+          <p>Bot de WhatsApp conectado a Gemini y Supabase para agendar turnos y gestionar la agenda en lenguaje natural. Revisa la disponibilidad real del día (días cerrados, bloqueos y turnos ya ocupados para evitar encimamientos), mantiene el contexto de la charla por 24 horas y exige confirmación explícita antes de guardar reservas o aplicar cambios del dueño, como ver turnos, bloquear días o actualizar precios.</p>
           <ul class="tags">
             <li>Python</li><li>FastAPI</li><li>Supabase</li><li>Gemini API</li><li>WhatsApp Cloud API</li>
           </ul>
-          <!-- Agregar el link pendiente al repo -->
-          <a href="#" target="_blank" rel="noopener" class="project__link">
+          <a href="https://github.com/lucasponnce/bot-turnos" target="_blank" rel="noopener" class="project__link">
             <i class="devicon-github-original" aria-hidden="true"></i>
             Ver repositorio
           </a>
@@ -109,7 +110,7 @@
 
     <section id="sobre-mi" class="about">
       <h2>Sobre mí</h2>
-      <p>Soy estudiante avanzado de Ingeniería en Sistemas en la UTN FRVM. Me interesa el desarrollo backend, el diseño de bases de datos y el análisis de datos. Me gusta entender bien el problema antes de escribir código y modelar los datos con cuidado, porque ahí se define gran parte de cómo va a funcionar el sistema. Trabajo de forma ordenada, en equipo y por etapas, probando lo que construyo, y prefiero proyectos que se parezcan a casos reales más que a ejercicios de cátedra.</p>
+      <p>Me especializo en backend: construyo APIs y diseño bases de datos. Priorizo entender a fondo la lógica de negocio antes de escribir código y modelar los datos con precisión, porque ahí se define la estabilidad de un sistema. Estuve a cargo del backend de un sistema de gestión de compras, ventas y stock (NestJS, PostgreSQL, JWT, Docker) y desarrollé un bot que agenda turnos por WhatsApp con IA, conectado a la disponibilidad real de un negocio. Curso el tramo final de Ingeniería en Sistemas en la UTN FRVM y busco una pasantía o un puesto junior como desarrollador backend.</p>
     </section>
     <section id="habilidades" class="skills">
       <h2>Mis Habilidades</h2>
@@ -138,13 +139,12 @@
       </ul>
     </section>
     <section id="contacto" class="contact">
-      <h2>Trabajemos juntos</h2>
+      <h2>Trabajemos Juntos</h2>
       <p class="contact__intro">
-        ¿Querés charlar sobre una oportunidad? Escribime a
+        Estoy buscando sumarme a un equipo de desarrollo backend donde pueda aportar y seguir creciendo. Escribime a
         <a href="mailto:luucasponnce75@gmail.com" class="contact__mail">luucasponnce75@gmail.com</a>
-        o usá el formulario.
+        o dejame un mensaje para ponernos en contacto.
       </p>
-
       <form class="form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="4829821f-433c-4ff6-96c7-cce2b6be56e8">
         <input type="hidden" name="subject" value="Nuevo mensaje desde el portfolio">
