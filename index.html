@@ -1,9 +1,10 @@
+<!-- Chusmeando el código? Si necesitás un desarrollador backend, escribime a luucasponnce75@gmail.com -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lucas Ponce - Desarrollador Backend</title>
+  <title>Lucas Ponce - Dev Backend</title>
   <meta name="description" content="Estudiante de Ingeniería en Sistemas. Desarrollo backend.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,57 +12,69 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 </head>
 <body>
   <header class="site-header">
     <nav class="nav">
-        <a href="#inicio" class="nav__brand">Lucas Ponce</a>
+      <a href="#inicio" class="nav__brand">Lucas Ponce</a>
 
-        <ul class="nav__links">
-            <li><a href="#proyectos">Proyectos</a></li>
-            <li><a href="#sobre-mi">Sobre Mí</a></li>
-            <li><a href="#habilidades">Habilidades</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+      <ul class="nav__links">
+        <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#sobre-mi" data-i18n="nav.about">Sobre Mí</a></li>
+        <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
 
-        <div class="nav__social">
-            <a href="https://github.com/lucasponnce" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-                </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/lucasponnce" target="_blank" rel="noopener" aria-label="LinkedIn">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
-                </svg>
-            </a>
-        </div>
+      <div class="nav__social">
+        <a href="https://github.com/lucasponnce" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lucasponnce" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" class="lang-switch" aria-label="Cambiar idioma" aria-pressed="false">
+        <span class="lang-switch__thumb" aria-hidden="true"></span>
+        <span class="lang-switch__opt is-active" data-lang="es">ES</span>
+        <span class="lang-switch__opt" data-lang="en">EN</span>
+      </button>
     </nav>
   </header>
 
   <main>
-    <section id="inicio" class="hero">
+    <section id="inicio">
       <div class="hero__inner">
         <div class="hero__text">
           <h1>
             <span class="hero__name">Lucas Ponce</span>
-            <span class="hero__role">Desarrollador Backend</span>
+            <span class="hero__role" data-i18n="hero.role">Desarrollador Backend</span>
           </h1>
-          <p class="hero__sub">Estudiante avanzado de Ingeniería en Sistemas. Construyo APIs y sistemas con Python, FastAPI, NestJS y PostgreSQL.</p>
+          <p class="hero__sub" data-i18n="hero.sub">Estudiante avanzado de Ingeniería en Sistemas. Construyo APIs y sistemas con Python, FastAPI, NestJS y PostgreSQL.</p>
+          <div class="hero__actions">
+            <a href="assets/cv-lucas-ponce.pdf" download class="btn btn--cv" data-i18n="hero.cv">Descargar CV</a>
+          </div>
         </div>
 
-        <!-- Reemplazar esto cuando esté cargada la foto <img src="img/foto.jpg" alt="Foto de Lucas" class="hero__photo" width="320" height="320"> -->
+        <!-- Reemplazar esto cuando esté cargada la foto: <img src="img/foto-perfil.jpg" alt="Foto de Lucas" class="hero__photo" width="320" height="320"> -->
         <img class="hero__photo" alt="Foto de Lucas" width="320" height="320"
           src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 320'%3E%3Crect width='320' height='320' fill='%231E293B'/%3E%3Ccircle cx='160' cy='125' r='55' fill='%2394A3B8'/%3E%3Cpath d='M50 320c0-70 50-115 110-115s110 45 110 115z' fill='%2394A3B8'/%3E%3C/svg%3E">
       </div>
     </section>
+
     <section id="proyectos" class="projects">
-      <h2>Mis Proyectos</h2>
+      <h2 data-i18n="projects.title">Mis Proyectos</h2>
 
       <article class="project">
         <div class="project__text">
-          <h3>Sistema de gestión para distribuidora de bebidas</h3>
-          <p>Backend y panel de control para gestión de stock mayorista, trazabilidad por lotes con lógica FEFO, roles y alertas de reposición. Arquitectura y detalle en el README.</p>
+          <h3 data-i18n="project1.title">Sistema de gestión para distribuidora de bebidas</h3>
+          <p data-i18n="project1.desc">Backend y panel de control para la gestión integral de una distribuidora mayorista de bebidas. Implementa circuitos de compras, ventas, devoluciones y ajustes de stock con trazabilidad por lotes y lógica FEFO, priorizando la integridad de datos mediante bajas lógicas y validaciones de negocio. Cuenta con autenticación JWT por roles, rate limiting, entorno contenerizado con Docker y alertas automáticas por WhatsApp para reposición y vencimientos.</p>
           <ul class="tags">
             <li>NestJS</li>
             <li>TypeScript</li>
@@ -72,112 +85,153 @@
           </ul>
           <a href="https://github.com/lucasponnce/seminario-distribuidora" target="_blank" rel="noopener" class="project__link">
             <i class="devicon-github-original" aria-hidden="true"></i>
-            Ver repositorio
+            <span data-i18n="project.link">Ver repositorio</span>
           </a>
         </div>
-      </article>
-
-      <article class="project project--reverse">
-        <div class="project__text">
-          <h3>Bot de Turnos - LP Peluquería</h3>
-          <p>Bot de WhatsApp conectado a Gemini y Supabase para agendar turnos y gestionar la agenda en lenguaje natural. Revisa la disponibilidad real del día (días cerrados, bloqueos y turnos ya ocupados para evitar encimamientos), mantiene el contexto de la charla por 24 horas y exige confirmación explícita antes de guardar reservas o aplicar cambios del dueño, como ver turnos, bloquear días o actualizar precios.</p>
-          <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>Supabase</li><li>Gemini API</li><li>WhatsApp Cloud API</li>
-          </ul>
-          <a href="https://github.com/lucasponnce/bot-turnos" target="_blank" rel="noopener" class="project__link">
-            <i class="devicon-github-original" aria-hidden="true"></i>
-            Ver repositorio
-          </a>
-        </div>
-        <div class="project__media"></div>
       </article>
 
       <article class="project">
         <div class="project__text">
-          <h3>API Guardian</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus dolores reiciendis omnis perferendis rem culpa!</p>
+          <h3 data-i18n="project2.title">Bot de Turnos - LP Peluquería</h3>
+          <p data-i18n="project2.desc">Bot de WhatsApp conectado a Gemini y Supabase para agendar turnos y gestionar la agenda por chat, sin la necesidad de comandos. Revisa la disponibilidad real del día (días cerrados, bloqueos y turnos ocupados para evitar solapamientos), recuerda el contexto de la charla por 24 horas y exige confirmación explícita antes de guardar turnos o aplicar cambios del dueño, como ver turnos, bloquear días o actualizar precios.</p>
           <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>scikit-learn</li>
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Supabase</li>
+            <li>Gemini API</li>
+            <li>WhatsApp Cloud API</li>
+          </ul>
+          <a href="https://github.com/lucasponnce/bot-turnos" target="_blank" rel="noopener" class="project__link">
+            <i class="devicon-github-original" aria-hidden="true"></i>
+            <span data-i18n="project.link">Ver repositorio</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__text">
+          <h3 data-i18n="project3.title">API Guardian</h3>
+          <p data-i18n="project3.desc">Sistema de monitoreo y seguridad para APIs REST desarrollado con FastAPI y PostgreSQL. Separa la API objetivo (con JWT y middleware de logging que redacta datos sensibles), un simulador de tráfico y un motor de análisis que combina Isolation Forest con reglas para detectar fuerza bruta, scraping, fuzzing y SQL injection, generando alertas trazables vinculadas a los requests que las originaron.</p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>JWT</li>
+            <li>scikit-learn</li>
           </ul>
           <a href="https://github.com/lucasponnce/api-guardian" target="_blank" rel="noopener" class="project__link">
             <i class="devicon-github-original" aria-hidden="true"></i>
-            Ver repositorio
+            <span data-i18n="project.link">Ver repositorio</span>
           </a>
         </div>
-        <div class="project__media"></div>
       </article>
     </section>
 
     <section id="sobre-mi" class="about">
-      <h2>Sobre mí</h2>
-      <p>Me especializo en backend: construyo APIs y diseño bases de datos. Priorizo entender a fondo la lógica de negocio antes de escribir código y modelar los datos con precisión, porque ahí se define la estabilidad de un sistema. Estuve a cargo del backend de un sistema de gestión de compras, ventas y stock (NestJS, PostgreSQL, JWT, Docker) y desarrollé un bot que agenda turnos por WhatsApp con IA, conectado a la disponibilidad real de un negocio. Curso el tramo final de Ingeniería en Sistemas en la UTN FRVM y busco una pasantía o un puesto junior como desarrollador backend.</p>
+      <h2 data-i18n="about.title">Sobre mí</h2>
+      <div class="about__inner">
+        <p data-i18n="about.p1">Me especializo en backend: construyo APIs y diseño bases de datos. Priorizo entender a fondo la lógica de negocio antes de escribir código y modelar los datos con precisión, porque ahí se define la estabilidad de un sistema.</p>
+        <p data-i18n="about.p2">Estuve a cargo del backend de un sistema de gestión de compras, ventas y stock (NestJS, PostgreSQL, JWT, Docker) y desarrollé un bot que agenda turnos por WhatsApp con IA, conectado a la disponibilidad real de un negocio.</p>
+        <p data-i18n="about.p3">Curso el tramo final de Ingeniería en Sistemas en la UTN FRVM y busco una pasantía o un puesto junior como desarrollador backend.</p>
+      </div>
     </section>
-    <section id="habilidades" class="skills">
-      <h2>Mis Habilidades</h2>
 
-      <ul class="tags tags--skills">
-        <li><i class="devicon-python-plain" aria-hidden="true"></i>Python</li>
-        <li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li>
-        <li><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
-        <li><i class="devicon-nestjs-original" aria-hidden="true"></i>NestJS</li>
-        <li><i class="devicon-postgresql-plain" aria-hidden="true"></i>PostgreSQL</li>
-        <li><i class="devicon-fastapi-plain" aria-hidden="true"></i>FastAPI</li>
-        <li><i class="devicon-angularjs-plain" aria-hidden="true"></i>Angular</li>
-        <li><i class="devicon-supabase-plain" aria-hidden="true"></i>Supabase</li>
-        <li><i class="devicon-docker-plain" aria-hidden="true"></i>Docker</li>
-        <li><i class="devicon-git-plain" aria-hidden="true"></i>Git</li>
-        <li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
-        <li><i class="devicon-postman-plain" aria-hidden="true"></i>Postman</li>
-      </ul>
+    <section id="habilidades" class="skills">
+      <h2 data-i18n="skills.title">Mis Habilidades</h2>
+
+      <div class="skills__grid">
+        <article class="skills__card">
+          <h3 data-i18n="skills.backend">Backend</h3>
+          <ul class="tags tags--skills">
+            <li><i class="devicon-python-plain" aria-hidden="true"></i>Python</li>
+            <li><i class="devicon-fastapi-plain" aria-hidden="true"></i>FastAPI</li>
+            <li><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+            <li><i class="devicon-nestjs-original" aria-hidden="true"></i>NestJS</li>
+            <li><i class="devicon-postgresql-plain" aria-hidden="true"></i>PostgreSQL</li>
+            <li><i class="devicon-supabase-plain" aria-hidden="true"></i>Supabase</li>
+          </ul>
+        </article>
+
+        <article class="skills__card">
+          <h3 data-i18n="skills.frontend">Frontend</h3>
+          <ul class="tags tags--skills">
+            <li><i class="devicon-angularjs-plain" aria-hidden="true"></i>Angular</li>
+            <li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li>
+            <li><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+          </ul>
+        </article>
+
+        <article class="skills__card">
+          <h3 data-i18n="skills.tools">Herramientas</h3>
+          <ul class="tags tags--skills">
+            <li><i class="devicon-docker-plain" aria-hidden="true"></i>Docker</li>
+            <li><i class="devicon-git-plain" aria-hidden="true"></i>Git</li>
+            <li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
+            <li><i class="devicon-postman-plain" aria-hidden="true"></i>Postman</li>
+          </ul>
+        </article>
+
+        <article class="skills__card">
+          <h3 data-i18n="skills.learning">Aprendiendo</h3>
+          <ul class="tags tags--skills">
+            <li><i class="devicon-reactnative-original" aria-hidden="true"></i>React Native</li>
+            <li><i class="devicon-expo-original" aria-hidden="true"></i>Expo</li>
+          </ul>
+        </article>
+      </div>
 
       <ul class="tags tags--soft">
-        <li>Resolución de problemas</li>
-        <li>Comunicación efectiva</li>
-        <li>Trabajo en equipo</li>
-        <li>Pensamiento crítico</li>
-        <li>Aprendizaje continuo</li>
+        <li data-i18n="soft.1">Resolución de problemas</li>
+        <li data-i18n="soft.2">Trabajo en equipo</li>
+        <li data-i18n="soft.3">Aprendizaje continuo</li>
+        <li data-i18n="soft.4">Comunicación efectiva</li>
+        <li data-i18n="soft.5">Pensamiento crítico</li>
       </ul>
     </section>
+
     <section id="contacto" class="contact">
-      <h2>Trabajemos Juntos</h2>
-      <p class="contact__intro">
-        Estoy buscando sumarme a un equipo de desarrollo backend donde pueda aportar y seguir creciendo. Escribime a
-        <a href="mailto:luucasponnce75@gmail.com" class="contact__mail">luucasponnce75@gmail.com</a>
-        o dejame un mensaje para ponernos en contacto.
-      </p>
+      <h2 data-i18n="contact.title">Hablemos</h2>
+      <div class="contact__intro">
+        <p data-i18n="contact.p1">Estoy buscando sumarme a un equipo de desarrollo backend donde pueda aportar y seguir creciendo.</p>
+        <p data-i18n-html="contact.p2">
+          Escribime a
+          <a href="mailto:luucasponnce75@gmail.com" class="contact__mail">luucasponnce75@gmail.com</a>
+          o dejame un mensaje para ponernos en contacto.
+        </p>
+      </div>
       <form class="form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="4829821f-433c-4ff6-96c7-cce2b6be56e8">
         <input type="hidden" name="subject" value="Nuevo mensaje desde el portfolio">
         <input type="checkbox" name="botcheck" class="form__honeypot" tabindex="-1" autocomplete="off">
 
-        <label for="nombre">Nombre</label>
+        <label for="nombre" data-i18n="form.name">Nombre</label>
         <input type="text" id="nombre" name="name" required>
 
-        <label for="email">Email</label>
+        <label for="email" data-i18n="form.email">Email</label>
         <input type="email" id="email" name="email" required>
 
-        <label for="mensaje">Mensaje</label>
+        <label for="mensaje" data-i18n="form.message">Mensaje</label>
         <textarea id="mensaje" name="message" rows="5" required></textarea>
 
-        <button type="submit" class="btn">Enviar mensaje</button>
+        <button type="submit" class="btn" data-i18n="form.submit">Enviar mensaje</button>
       </form>
 
       <p class="form__status" role="status" aria-live="polite"></p>
-
-      <div class="contact__social">
-        <a href="https://github.com/lucasponnce" target="_blank" rel="noopener">
-          <i class="devicon-github-original" aria-hidden="true"></i>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/lucasponnce" target="_blank" rel="noopener">
-          <i class="devicon-linkedin-plain" aria-hidden="true"></i>
-          LinkedIn
-        </a>
-      </div>
     </section>
   </main>
 
-  <footer></footer>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">© 2027 Lucas Ponce</p>
+      <p class="site-footer__note">
+        <span data-i18n="footer.note">Hecho con HTML, CSS y JS</span>
+        <span class="site-footer__code-wrap">
+          <span aria-hidden="true">|</span>
+          <a href="https://github.com/lucasponnce/portfolio" target="_blank" rel="noopener noreferrer" data-i18n="footer.code">Ver código</a>
+        </span>
+      </p>
+    </div>
+  </footer>
   <script src="js/main.js"></script>
 </body>
 </html>
